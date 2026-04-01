@@ -1,6 +1,6 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Github, Sparkles } from "lucide-react";
+import { ArrowRight, Github } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -64,29 +64,22 @@ export default function LandingPage() {
         </div>
       </nav>
 
-      <section className="px-6 pb-16 pt-10 sm:pb-24 sm:pt-14">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-          <div className="max-w-3xl">
-            <Badge className="mb-6 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-[11px] font-medium text-white/75">
-              <Sparkles className="size-3.5" />
-              Mastrovia projects
-            </Badge>
+      <section className="px-6 pb-14 pt-12 sm:pb-20 sm:pt-18">
+        <div className="mx-auto max-w-7xl">
+          <div className="max-w-2xl">
+            <p className="text-sm font-medium text-white/55">Mastrovia Playground</p>
 
-            <h1 className="max-w-4xl text-[clamp(2.8rem,10vw,7.2rem)] leading-[0.95] font-semibold tracking-[-0.06em] text-white">
-              Mastrovia
-              <span className="block text-white/55">projects</span>
+            <h1 className="mt-4 text-[clamp(2.8rem,9vw,5.5rem)] leading-[0.96] font-semibold tracking-[-0.05em] text-white">
+              Games and fun
+              <span className="block text-white/55">web projects.</span>
             </h1>
 
-            <p className="mt-4 max-w-xl text-sm leading-7 text-white/62 sm:text-base">
-              Games and fun builds from the studio.
+            <p className="mt-5 max-w-xl text-sm leading-7 text-white/60 sm:text-base">
+              A simple collection of projects built under Mastrovia.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Button
-                asChild
-                size="lg"
-                className="h-11 rounded-full bg-[linear-gradient(135deg,#fff_0%,#f3f3f3_100%)] px-6 text-sm font-semibold text-black hover:opacity-95 sm:h-12"
-              >
+              <Button asChild size="lg" className="h-11 rounded-full bg-white px-6 text-sm font-semibold text-black hover:bg-white/90 sm:h-12">
                 <Link href="#experiments">
                   Browse projects
                   <ArrowRight className="size-4" />
@@ -96,66 +89,14 @@ export default function LandingPage() {
                 asChild
                 size="lg"
                 variant="outline"
-                className="h-11 rounded-full border-white/15 bg-white/5 px-6 text-sm font-medium text-white hover:bg-white/10 sm:h-12"
+                className="h-11 rounded-full border-white/15 bg-transparent px-6 text-sm font-medium text-white hover:bg-white/5 sm:h-12"
               >
                 <Link href="https://mastrovia.com" target="_blank">
-                  Visit studio
+                  Visit Mastrovia
                 </Link>
               </Button>
             </div>
           </div>
-
-          <aside className="relative mx-auto hidden w-full max-w-xl md:block lg:max-w-none">
-            <div className="relative aspect-[4/4.4] sm:aspect-[4/3.7]">
-              <div className="absolute inset-x-8 top-0 hidden h-24 rounded-[2rem] border border-white/8 bg-white/[0.03] sm:block" />
-
-              <Link
-                href={games[1].href}
-                className="absolute right-0 top-6 block w-[78%] overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#121316] shadow-[0_28px_80px_rgba(0,0,0,0.35)] transition-transform duration-300 hover:-translate-y-1"
-              >
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src={games[1].image}
-                    alt={games[1].title}
-                    fill
-                    className="object-cover opacity-85"
-                  />
-                  <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(9,10,12,0.92),rgba(9,10,12,0.16),transparent)]" />
-                </div>
-                <div className="p-5">
-                  <p className="text-[11px] uppercase tracking-[0.28em] text-white/35">{games[1].category}</p>
-                  <h3 className="mt-2 text-xl font-semibold tracking-[-0.03em] text-white">{games[1].title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-white/56">Fast, direct, and easy to revisit.</p>
-                </div>
-              </Link>
-
-              <Link
-                href={games[0].href}
-                className="absolute bottom-0 left-0 block w-[88%] overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#15161a] shadow-[0_28px_80px_rgba(0,0,0,0.45)] transition-transform duration-300 hover:-translate-y-1"
-              >
-                <div className="relative aspect-[16/10]">
-                  <Image
-                    src={games[0].image}
-                    alt={games[0].title}
-                    fill
-                    priority
-                    className="object-cover"
-                  />
-                  <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(9,10,12,0.95),rgba(9,10,12,0.2),transparent)]" />
-                </div>
-                <div className="flex items-end justify-between gap-4 p-5">
-                  <div>
-                    <p className="text-[11px] uppercase tracking-[0.28em] text-white/35">{games[0].category}</p>
-                    <h3 className="mt-2 text-2xl font-semibold tracking-[-0.03em] text-white">{games[0].title}</h3>
-                    <p className="mt-2 text-sm leading-6 text-white/58">A classic puzzle with a clean presentation.</p>
-                  </div>
-                  <span className="hidden rounded-full border border-white/12 px-3 py-1 text-xs text-white/68 sm:inline-flex">
-                    02 projects
-                  </span>
-                </div>
-              </Link>
-            </div>
-          </aside>
         </div>
       </section>
 
