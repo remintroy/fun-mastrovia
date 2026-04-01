@@ -481,6 +481,24 @@ export default function ReactionSpeed() {
           </div>
         </div>
       </div>
+
+      <footer className="border-t border-white/10 px-6 py-8">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p className="text-sm font-medium text-white">Reaction Speed</p>
+            <p className="mt-1 text-sm text-white/50">A reaction time game built under Mastrovia.</p>
+          </div>
+
+          <Link
+            href="https://mastrovia.com"
+            target="_blank"
+            className="inline-flex items-center gap-2 text-sm text-white/70 transition-colors hover:text-white"
+          >
+            Visit mastrovia.com
+            <ArrowLeft className="size-4 rotate-180" />
+          </Link>
+        </div>
+      </footer>
     </div>
   );
 }
